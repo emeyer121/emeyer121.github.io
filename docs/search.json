@@ -4,14 +4,14 @@
     "href": "index.html",
     "title": "Emily E Meyer",
     "section": "",
-    "text": "emeyer121@gmail.com\nComputational Neuroscience PhD Student\nUniversity of Pennsylvania\n\n\n\n\n\nComputational Neuroscience PhD Candidate at the University of Pennsylvania. Excited about understanding how we process our visual environment using behavioral, computational, and neural data. Experienced in extracting signals from noisy, natural experimental paradigms and using models to learn more about brain and behavior.\n\n\n\n\n  \n    \n    Project 1\n  \n\n  \n    \n    Project 2"
+    "text": "emeyer121@gmail.com\nComputational Neuroscience PhD Student\nUniversity of Pennsylvania\n\n\n\n\n\nComputational Neuroscience PhD Candidate at the University of Pennsylvania. Excited about understanding how we process our visual environment using behavioral, computational, and neural data. Experienced in extracting signals from noisy, natural experimental paradigms and using models to learn more about brain and behavior.\n\n\n\n\n  \n    \n    Tree Shrew Object Recognition\n  \n\n  \n    \n    Fenestration ↗"
   },
   {
     "objectID": "index.html#projects",
     "href": "index.html#projects",
     "title": "Emily E Meyer",
     "section": "",
-    "text": "Project 1\n  \n\n  \n    \n    Project 2"
+    "text": "Tree Shrew Object Recognition\n  \n\n  \n    \n    Fenestration ↗"
   },
   {
     "objectID": "about.html",
@@ -19,5 +19,40 @@
     "title": "About",
     "section": "",
     "text": "About this site"
+  },
+  {
+    "objectID": "posts/tree-shrew-obj-rec/index.html",
+    "href": "posts/tree-shrew-obj-rec/index.html",
+    "title": "Transformation-tolerant object recognition in tree shrews despite lacking a fovea",
+    "section": "",
+    "text": "← Back to Home"
+  },
+  {
+    "objectID": "posts/tree-shrew-obj-rec/index.html#overview",
+    "href": "posts/tree-shrew-obj-rec/index.html#overview",
+    "title": "Tree Shrew Object Recognition",
+    "section": "",
+    "text": "← Back to Home"
+  },
+  {
+    "objectID": "posts/tree-shrew-obj-rec/index.html#background",
+    "href": "posts/tree-shrew-obj-rec/index.html#background",
+    "title": "Emily E Meyer",
+    "section": "Background",
+    "text": "Background\nWrite background here. You can add a static figure like this:\n\n\n\nFigure caption here"
+  },
+  {
+    "objectID": "posts/tree-shrew-obj-rec/index.html#methods",
+    "href": "posts/tree-shrew-obj-rec/index.html#methods",
+    "title": "Emily E Meyer",
+    "section": "Methods",
+    "text": "Methods\nWrite methods here.\n\nMore sections coming soon. ```"
+  },
+  {
+    "objectID": "posts/tree-shrew-obj-rec/index.html#what-are-tree-shrews-why-are-you-studying-them",
+    "href": "posts/tree-shrew-obj-rec/index.html#what-are-tree-shrews-why-are-you-studying-them",
+    "title": "Transformation-tolerant object recognition in tree shrews despite lacking a fovea",
+    "section": "What are tree shrews? Why are you studying them?",
+    "text": "What are tree shrews? Why are you studying them?\n\n  ← Back to Home"
   }
 ]
