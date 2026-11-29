@@ -145,6 +145,34 @@ a:hover {
   letter-spacing: 0.04em;
 }
 
+/* ── Publications ───────────────────────── */
+.publication-list {
+  margin-top: 1rem;
+}
+
+.publication-list p {
+  margin-bottom: 1.1rem;
+  padding-left: 1rem;
+  border-left: 3px solid var(--accent-light);
+  line-height: 1.55;
+}
+
+.publication-list strong {
+  color: var(--accent-primary);
+  font-weight: 800;              /* Lux's default "bolder" barely shows */
+}
+
+.publication-list a {
+  overflow-wrap: anywhere;       /* long DOIs wrap on phones */
+  white-space: nowrap;
+}
+
+@media (max-width: 767.98px) {
+  .publication-list a {
+    white-space: normal;
+  }
+}
+
 /* ── Mobile / Narrow Screens ────────────── */
 /* Below 768px the sidebar stacks above the main content */
 @media (max-width: 767.98px) {
