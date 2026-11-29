@@ -6,7 +6,7 @@ toc: false
 
 ::::: {.grid}
 
-:::: {.g-col-3}
+:::: {.g-col-12 .g-col-md-4 .g-col-lg-3}
 ::: {.sidebar-container}
 
 ![](assets/headshot.png){.profile-pic}
@@ -35,7 +35,7 @@ University of Pennsylvania
 :::
 ::::
 
-:::: {.g-col-9}
+:::: {.g-col-12 .g-col-md-8 .g-col-lg-9}
 
 # Emily E Meyer
 

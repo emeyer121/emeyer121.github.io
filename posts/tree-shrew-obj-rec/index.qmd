@@ -11,7 +11,13 @@ css: post-styles.css
 </a>
 ```
 
-## What are tree shrews? Why are you studying them?
+## How does someone study the visual system?
+
+- often people use other primates to understand how humans see
+- previous paper showing that humans and monkeys have lots of similarities in their visual system
+- but how far back does this go?
+- one idea is that if two species have similar behaviors then they likely have some similarities in the underlying structure and function of the brain
+- we use tree shrews for this reason to tease apart the specific structures and functions that give rise to our visual abilities
 
 ```{=html}
 <a href="../../index.html" class="back-button">
