@@ -6,7 +6,7 @@ toc: false
 
 ::::: {.grid}
 
-:::: {.g-col-3}
+:::: {.g-col-12 .g-col-md-4 .g-col-lg-3}
 ::: {.sidebar-container}
 
 ![](assets/headshot.png){.profile-pic}
@@ -35,7 +35,7 @@ University of Pennsylvania
 :::
 ::::
 
-:::: {.g-col-9}
+:::: {.g-col-12 .g-col-md-8 .g-col-lg-9}
 
 # Emily E Meyer
 
@@ -46,14 +46,14 @@ Computational Neuroscience PhD Candidate at the University of Pennsylvania. Exci
 ```{=html}
 <div class="project-grid">
 
-  <a href="posts/project1/index.html" class="project-card">
-    <img src="assets/shrew.png" alt="Project 1"/>
-    <div class="project-overlay"><span>Project 1</span></div>
+  <a href="posts/tree-shrew-obj-rec/index.html" class="project-card">
+    <img src="assets/shrew.png" alt="Tree Shrew Object Recognition"/>
+    <div class="project-overlay"><span>Tree Shrew Object Recognition</span></div>
   </a>
 
-  <a href="posts/project2/index.html" class="project-card">
-    <img src="assets/einstein_windows.png" alt="Project 2"/>
-    <div class="project-overlay"><span>Project 2</span></div>
+  <a href="https://fenestration.plenoptic.org/en/latest/" target="_blank" class="project-card">
+    <img src="assets/einstein_windows.png" alt="Fenestration"/>
+    <div class="project-overlay"><span>Fenestration ↗</span></div>
   </a>
 
 </div>
