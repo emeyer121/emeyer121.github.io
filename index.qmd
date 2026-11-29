@@ -59,6 +59,22 @@ Computational Neuroscience PhD Candidate at the University of Pennsylvania. Exci
 </div>
 ```
 
+## Publications
+
+::: {.publication-list}
+
+**Meyer EE**, Ong WS, Song C, Cottaris NP, Zhang L, Collina J, Brainard DH, Arcaro MJ. (2026). Transformation-tolerant object recognition in tree shrews despite lacking a fovea. *Under revision.*
+
+**Meyer EE**, Martynek M, Kastner S, Livingstone MS, Arcaro MJ. (2025). Expansion of a conserved architecture drives the evolution of the primate visual cortex. *Proc. Natl. Acad. Sci. U.S.A.* [doi:10.1073/pnas.2421585122](https://doi.org/10.1073/pnas.2421585122){target="_blank"}
+
+Nienborg H & **Meyer EE**. (2021). Neuroscience needs behavior: inferring psychophysical strategy trial by trial. *Neuron.* [doi:10.1016/j.neuron.2021.01.025](https://doi.org/10.1016/j.neuron.2021.01.025){target="_blank"}
+
+Yu D, Febbo IG, Maroteaux MJ, Wang H, Song Y, Han X, Sun C, **Meyer EE**, Rowe S, Chen Y, Canavier CC, Schrader LA. (2021). The transcription factor Shox2 shapes neuron firing properties and suppresses seizures by regulation of key ion channels in thalamocortical neurons. *Cereb Cortex.* [doi:10.1093/cercor/bhaa414](https://doi.org/10.1093/cercor/bhaa414){target="_blank"}
+
+Teti M, **Meyer EE**, Kenyon G. (2020). Can lateral inhibition via sparse coding help explain V1 neuronal responses to natural stimuli? *IEEE Southwest Symposium on Image Analysis and Interpretation (SSIAI).* [doi:10.1109/SSIAI49293.2020.9094598](https://doi.org/10.1109/SSIAI49293.2020.9094598){target="_blank"}
+
+:::
+
 ::::
 
 :::::

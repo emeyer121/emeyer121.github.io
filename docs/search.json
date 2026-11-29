@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Emily E Meyer",
     "section": "",
-    "text": "emeyer121@gmail.com\nComputational Neuroscience PhD Student\nUniversity of Pennsylvania\n\n\n\n\n\nComputational Neuroscience PhD Candidate at the University of Pennsylvania. Excited about understanding how we process our visual environment using behavioral, computational, and neural data. Experienced in extracting signals from noisy, natural experimental paradigms and using models to learn more about brain and behavior.\n\n\n\n\n  \n    \n    Tree Shrew Object Recognition\n  \n\n  \n    \n    Fenestration ↗"
+    "text": "emeyer121@gmail.com\nComputational Neuroscience PhD Student\nUniversity of Pennsylvania\n\n\n\n\n\nComputational Neuroscience PhD Candidate at the University of Pennsylvania. Excited about understanding how we process our visual environment using behavioral, computational, and neural data. Experienced in extracting signals from noisy, natural experimental paradigms and using models to learn more about brain and behavior.\n\n\n\n\n  \n    \n    Tree Shrew Object Recognition\n  \n\n  \n    \n    Fenestration ↗\n  \n\n\n\n\n\n\nMeyer EE, Ong WS, Song C, Cottaris NP, Zhang L, Collina J, Brainard DH, Arcaro MJ. (2026). Transformation-tolerant object recognition in tree shrews despite lacking a fovea. Under revision.\nMeyer EE, Martynek M, Kastner S, Livingstone MS, Arcaro MJ. (2025). Expansion of a conserved architecture drives the evolution of the primate visual cortex. Proc. Natl. Acad. Sci. U.S.A. doi:10.1073/pnas.2421585122\nNienborg H & Meyer EE. (2021). Neuroscience needs behavior: inferring psychophysical strategy trial by trial. Neuron. doi:10.1016/j.neuron.2021.01.025\nYu D, Febbo IG, Maroteaux MJ, Wang H, Song Y, Han X, Sun C, Meyer EE, Rowe S, Chen Y, Canavier CC, Schrader LA. (2021). The transcription factor Shox2 shapes neuron firing properties and suppresses seizures by regulation of key ion channels in thalamocortical neurons. Cereb Cortex. doi:10.1093/cercor/bhaa414\nTeti M, Meyer EE, Kenyon G. (2020). Can lateral inhibition via sparse coding help explain V1 neuronal responses to natural stimuli? IEEE Southwest Symposium on Image Analysis and Interpretation (SSIAI). doi:10.1109/SSIAI49293.2020.9094598"
   },
   {
     "objectID": "index.html#projects",
@@ -54,5 +54,19 @@
     "title": "Transformation-tolerant object recognition in tree shrews despite lacking a fovea",
     "section": "What are tree shrews? Why are you studying them?",
     "text": "What are tree shrews? Why are you studying them?\n\n  ← Back to Home"
+  },
+  {
+    "objectID": "posts/tree-shrew-obj-rec/index.html#how-does-someone-study-the-visual-system",
+    "href": "posts/tree-shrew-obj-rec/index.html#how-does-someone-study-the-visual-system",
+    "title": "Transformation-tolerant object recognition in tree shrews despite lacking a fovea",
+    "section": "How does someone study the visual system?",
+    "text": "How does someone study the visual system?\n\noften people use other primates to understand how humans see\nprevious paper showing that humans and monkeys have lots of similarities in their visual system\nbut how far back does this go?\none idea is that if two species have similar behaviors then they likely have some similarities in the underlying structure and function of the brain\nwe use tree shrews for this reason to tease apart the specific structures and functions that give rise to our visual abilities\n\n\n  ← Back to Home"
+  },
+  {
+    "objectID": "index.html#publications",
+    "href": "index.html#publications",
+    "title": "Emily E Meyer",
+    "section": "",
+    "text": "Meyer EE, Ong WS, Song C, Cottaris NP, Zhang L, Collina J, Brainard DH, Arcaro MJ. (2026). Transformation-tolerant object recognition in tree shrews despite lacking a fovea. Under revision.\nMeyer EE, Martynek M, Kastner S, Livingstone MS, Arcaro MJ. (2025). Expansion of a conserved architecture drives the evolution of the primate visual cortex. Proc. Natl. Acad. Sci. U.S.A. doi:10.1073/pnas.2421585122\nNienborg H & Meyer EE. (2021). Neuroscience needs behavior: inferring psychophysical strategy trial by trial. Neuron. doi:10.1016/j.neuron.2021.01.025\nYu D, Febbo IG, Maroteaux MJ, Wang H, Song Y, Han X, Sun C, Meyer EE, Rowe S, Chen Y, Canavier CC, Schrader LA. (2021). The transcription factor Shox2 shapes neuron firing properties and suppresses seizures by regulation of key ion channels in thalamocortical neurons. Cereb Cortex. doi:10.1093/cercor/bhaa414\nTeti M, Meyer EE, Kenyon G. (2020). Can lateral inhibition via sparse coding help explain V1 neuronal responses to natural stimuli? IEEE Southwest Symposium on Image Analysis and Interpretation (SSIAI). doi:10.1109/SSIAI49293.2020.9094598"
   }
 ]
