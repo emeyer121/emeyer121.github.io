@@ -186,6 +186,30 @@ img.species-tree {
   margin-top: 0.6rem;
 }
 
+/* ── Embedded video ─────────────────────── */
+.post-video {
+  margin: 2rem auto;
+  max-width: 560px;
+}
+
+.post-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background: #000;
+}
+
+.post-video figcaption {
+  color: var(--text-subtle);
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  text-align: center;
+  font-style: italic;
+  margin-top: 0.6rem;
+}
+
 /* ── Figure idea placeholders (drafting only) ── */
 /* Dashed so they read as temporary; remove the blocks before publishing */
 .callout.figure-idea {

@@ -163,7 +163,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="what-does-the-world-look-like-to-a-tree-shrew" class="level2">
 <h2 class="anchored" data-anchor-id="what-does-the-world-look-like-to-a-tree-shrew">What does the world look like to a tree shrew?</h2>
-<p>Before testing the animals, we wanted to know what visual information actually makes it from the eye to the brain. To do that, we adapted <a href="https://isetbio.org/" target="_blank">ISETBio</a>, a computational model of the front end of human vision, into a tree shrew version that we call ISETTreeShrew. It uses measurements of the tree shrew eye to simulate how light passes through its optics and gets sampled by its cone cells.</p>
+<p>Before testing the animals, we wanted to know what visual information actually makes it from the eye to the brain. To do that, we adapted <a href="https://isetbio.org/" target="_blank">ISETBio</a>, a computational model of the front end of human vision, into a tree shrew version that we call <a href="https://github.com/isetbio/ISETTreeShrew" target="_blank">ISETTreeShrew</a>. It uses measurements of the tree shrew eye to simulate how light passes through its optics and gets sampled by its cone cells.</p>
 <p>We ran a set of natural images, including faces, bodies, and everyday objects, through both the human and tree shrew models at several sizes. Then we asked whether the relationships among the images (which ones look alike and which look different) were preserved in each species. They were, as long as the images were scaled up for the tree shrew. Tree shrew responses to large images closely matched human responses to images about ten times smaller, the same tenfold gap seen in behavioral measurements of their visual acuity.</p>
 <p>We also reconstructed what each eye “sees” from the simulated cone responses and fed those images through a deep neural network trained to recognize objects. For large images, information about object categories survived the tree shrew’s blurrier front end. In other words, tree shrews should have enough visual information to tell objects apart, as long as the objects are big enough.</p>
 <p>You can see this for yourself below. Because human vision is so sharp, the human view barely changes as the image gets smaller. The tree shrew view is a different story: small images lose most of their detail, while large ones come through looking much like the human view.</p>
@@ -194,7 +194,7 @@ ul.task-list li input[type="checkbox"] {
     <span class="rc-tag rc-tag-right">Tree shrew</span>
     <input class="rc-range" type="range" min="0" max="100" value="50" aria-label="Drag to compare the human and tree shrew views">
   </div>
-  <figcaption>Drag the slider to compare what the same image looks like after passing through a model of the human eye (left) and the tree shrew eye (right). Image size is how much of your field of view the image takes up, from smallest (1.25°, a bit smaller than your thumbnail at arm's length) to large (10°, about the width of your fist). Reconstructions from our ISETBio and ISETTreeShrew models; original images from Kriegeskorte et al. (2008).</figcaption>
+  <figcaption>Drag the slider to compare what the same image looks like after passing through a model of the human eye (left) and the tree shrew eye (right). Image size is how much of your field of view the image takes up, from smallest (1.25°, a bit smaller than your thumbnail at arm's length) to large (10°, about the width of your fist at arm's length). Reconstructions from our ISETBio and ISETTreeShrew models; original images from Kriegeskorte et al. (2008).</figcaption>
 </figure>
 <script>
 (() => {
@@ -235,6 +235,13 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="how-do-you-ask-a-tree-shrew-what-it-sees">How do you ask a tree shrew what it sees?</h2>
 <p>We built custom behavior boxes that attach directly to each animal’s home cage, so the tree shrews can walk in, work on the task whenever they like, and leave to take a break. Each trial starts when the shrew pokes its nose into a central port, which briefly shows a picture of a camel. Then two images appear, one on each side: a camel and a different object. Choosing the camel earns a sip of apple juice.</p>
 <p>The catch is that the camel never looks quite the same twice. It changes position, size, and viewpoint from trial to trial, so to do well the shrew has to recognize the camel itself rather than memorize a particular picture. The tree shrews were remarkably engaged, completing a median of 864 trials per session.</p>
+<figure class="post-video figure">
+  <video controls="" muted="" loop="" playsinline="" preload="metadata" poster="figures/task_video_poster.jpg">
+    <source src="figures/task_video.mp4" type="video/mp4">
+    Your browser doesn't support embedded video.
+  </video>
+  <figcaption>A tree shrew working on the task in its behavior box, seen from above. It pokes its nose into the port to start a trial, then chooses between the two images on the screen.</figcaption>
+</figure>
 <p>We tested three versions of the task, each harder than the last:</p>
 <ul>
 <li><strong>Camel vs.&nbsp;wrench:</strong> two objects with very different shapes.</li>
@@ -251,7 +258,7 @@ Figure idea: the task in action
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Video + diagram.</strong> Embed a short looping clip from Supplementary Video 1 (muted, autoplay) next to a simple step-by-step trial diagram: nose poke → reference camel → two choices → juice. Below it, one row of example images for each of the three task versions (simplified Figure 2C).</p>
+<p><strong>Diagram.</strong> A simple step-by-step trial diagram: nose poke → reference camel → two choices → juice. Below it, one row of example images for each of the three task versions (simplified Figure 2C).</p>
 </div>
 </div>
 </section>

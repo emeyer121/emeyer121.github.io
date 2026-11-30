@@ -5,6 +5,8 @@ toc: false
 css: post-styles.css
 resources:
   - figures/retina/*.png
+  - figures/task_video.mp4
+  - figures/task_video_poster.jpg
 ---
 
 ```{=html}
@@ -39,7 +41,7 @@ Tree shrews don't have a fovea, and their vision is roughly ten times blurrier t
 
 ## What does the world look like to a tree shrew?
 
-Before testing the animals, we wanted to know what visual information actually makes it from the eye to the brain. To do that, we adapted [ISETBio](https://isetbio.org/){target="_blank"}, a computational model of the front end of human vision, into a tree shrew version that we call ISETTreeShrew. It uses measurements of the tree shrew eye to simulate how light passes through its optics and gets sampled by its cone cells.
+Before testing the animals, we wanted to know what visual information actually makes it from the eye to the brain. To do that, we adapted [ISETBio](https://isetbio.org/){target="_blank"}, a computational model of the front end of human vision, into a tree shrew version that we call [ISETTreeShrew](https://github.com/isetbio/ISETTreeShrew){target="_blank"}. It uses measurements of the tree shrew eye to simulate how light passes through its optics and gets sampled by its cone cells.
 
 We ran a set of natural images, including faces, bodies, and everyday objects, through both the human and tree shrew models at several sizes. Then we asked whether the relationships among the images (which ones look alike and which look different) were preserved in each species. They were, as long as the images were scaled up for the tree shrew. Tree shrew responses to large images closely matched human responses to images about ten times smaller, the same tenfold gap seen in behavioral measurements of their visual acuity.
 
@@ -119,6 +121,16 @@ We built custom behavior boxes that attach directly to each animal's home cage, 
 
 The catch is that the camel never looks quite the same twice. It changes position, size, and viewpoint from trial to trial, so to do well the shrew has to recognize the camel itself rather than memorize a particular picture. The tree shrews were remarkably engaged, completing a median of 864 trials per session.
 
+```{=html}
+<figure class="post-video">
+  <video controls muted loop playsinline preload="metadata" poster="figures/task_video_poster.jpg">
+    <source src="figures/task_video.mp4" type="video/mp4">
+    Your browser doesn't support embedded video.
+  </video>
+  <figcaption>A tree shrew working on the task in its behavior box, seen from above. It pokes its nose into the port to start a trial, then chooses between the two images on the screen.</figcaption>
+</figure>
+```
+
 We tested three versions of the task, each harder than the last:
 
 - **Camel vs. wrench:** two objects with very different shapes.
@@ -126,7 +138,7 @@ We tested three versions of the task, each harder than the last:
 - **Camel vs. rhino:** two four-legged animals with much more similar overall shapes.
 
 ::: {.callout-note .figure-idea title="Figure idea: the task in action"}
-**Video + diagram.** Embed a short looping clip from Supplementary Video 1 (muted, autoplay) next to a simple step-by-step trial diagram: nose poke → reference camel → two choices → juice. Below it, one row of example images for each of the three task versions (simplified Figure 2C).
+**Diagram.** A simple step-by-step trial diagram: nose poke → reference camel → two choices → juice. Below it, one row of example images for each of the three task versions (simplified Figure 2C).
 :::
 
 ## Can tree shrews recognize objects they've never seen?
