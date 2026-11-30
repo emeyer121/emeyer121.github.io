@@ -13,3 +13,10 @@ h1, h2, h3, h4, h5, h6 {
 .quarto-title {
   border-bottom: none !important;
 }
+
+/* ── Species tree figure ────────────────── */
+/* Tall figure: cap its width on desktop so it isn't huge */
+img.species-tree {
+  max-width: 440px;
+  width: 100%;
+}

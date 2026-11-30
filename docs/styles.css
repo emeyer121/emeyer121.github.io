@@ -287,7 +287,9 @@ blockquote {
 
 .quarto-figure figcaption {
   color: var(--text-subtle);
-  font-size: 0.875rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;        /* Lux's default 1px tracking reads large */
+  line-height: 1.5;
   text-align: center;
   margin-top: 0.5rem;
   font-style: italic;
