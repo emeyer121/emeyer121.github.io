@@ -20,3 +20,181 @@ img.species-tree {
   max-width: 440px;
   width: 100%;
 }
+
+/* ── Human vs. tree shrew comparison slider ── */
+.retina-compare {
+  margin: 2rem auto;
+  max-width: 440px;
+}
+
+.rc-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.rc-select-label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.rc-select-label select {
+  font: inherit;
+  font-weight: 400;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid #c9c9c9;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.rc-sizes {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  flex-wrap: wrap;
+}
+
+.rc-sizes-label {
+  font-weight: 600;
+  margin-right: 0.2rem;
+}
+
+.rc-sizes button {
+  font: inherit;
+  padding: 0.25rem 0.55rem;
+  border: 1px solid var(--accent-primary);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--accent-primary);
+  cursor: pointer;
+  letter-spacing: 0;
+}
+
+.rc-sizes button[aria-pressed="true"] {
+  background: var(--accent-primary);
+  color: #fff;
+}
+
+.rc-stage {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border-radius: 8px;
+  overflow: hidden;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.rc-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  margin: 0;
+}
+
+/* Human view shows on the left of the divider */
+.rc-human {
+  clip-path: inset(0 calc(100% - var(--pos)) 0 0);
+}
+
+.rc-divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--pos);
+  width: 2px;
+  margin-left: -1px;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
+  pointer-events: none;
+}
+
+.rc-handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 34px;
+  height: 34px;
+  margin: -17px 0 0 -17px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+}
+
+.rc-handle::before {
+  content: "◂ ▸";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  color: #333;
+}
+
+.rc-tag {
+  position: absolute;
+  top: 8px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.rc-tag-left { left: 8px; }
+.rc-tag-right { right: 8px; }
+
+/* Invisible range input covering the image does the dragging (mouse, touch, keyboard) */
+.rc-range {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+}
+
+.rc-range:focus-visible + * ,
+.rc-stage:focus-within {
+  outline: 3px solid var(--accent-secondary);
+  outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  .rc-sizes-label { width: 100%; }
+}
+
+/* match the site's standard figure captions */
+.retina-compare figcaption {
+  color: var(--text-subtle);
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  text-align: center;
+  font-style: italic;
+  margin-top: 0.6rem;
+}
+
+/* ── Figure idea placeholders (drafting only) ── */
+/* Dashed so they read as temporary; remove the blocks before publishing */
+.callout.figure-idea {
+  border: 2px dashed var(--accent-primary) !important;
+  border-left-width: 2px !important;
+  background-color: var(--accent-light);
+  font-size: 0.9rem;
+}
+
+.callout.figure-idea .callout-header {
+  background-color: transparent !important;
+}

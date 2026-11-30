@@ -148,6 +148,177 @@ ul.task-list li input[type="checkbox"] {
 <figcaption>Evolutionary relationships between tree shrews, primates, and other mammals, with approximate divergence times in millions of years ago (MYA). Adapted from the <a href="https://www.arcarolab.org/species.html" target="_blank">Arcaro Lab</a>. Tree shrew photo (cropped): ian_dugdale, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">CC BY 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Tupaia_belangeri_86903773.jpg" target="_blank">Wikimedia Commons</a>. Macaque photo (cropped): Dr.&nbsp;Raju Kasambe, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Rhesus_Macaque_Macaca_mulatta_by_Dr._Raju_Kasambe_DSCN3402_(26).jpg" target="_blank">Wikimedia Commons</a>.</figcaption>
 </figure>
 </div>
+</section>
+<section id="what-does-it-take-to-recognize-an-object" class="level2">
+<h2 class="anchored" data-anchor-id="what-does-it-take-to-recognize-an-object">What does it take to recognize an object?</h2>
+<p>Think about scrolling through photos of your pet. In one they’re curled up asleep on the couch, in another they’re out at the park, in another they’re a small shape at the top of the stairs. Each of those pictures puts a completely different image on your retina, yet you recognize your pet instantly in every one. Neuroscientists call this <em>transformation-tolerant</em> object recognition, and it’s one of the hardest problems the visual system solves.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/dog_brain.svg" class="img-fluid figure-img" alt="Nine photos of the same black and white dog in different places and poses, seen by an eye in front of a line drawing of the brain. Arrows show visual information flowing from the eye to the thalamus, to the shaded early visual cortex at the back of the brain, and forward along the shaded ventral stream in the temporal lobe, ending in the thought 'That's my dog!'"></p>
+<figcaption>Many pictures of my dog, Dana! Changes in pose, distance, viewpoint, lighting, and surroundings all change the image on the retina, but we have no trouble recognizing her in every one. Visual information travels from the eye to the thalamus, then to early visual cortex at the back of the brain, and forward along the ventral stream in the temporal lobe, where objects are recognized. Brain drawing adapted from <a href="https://commons.wikimedia.org/wiki/File:Gray728.svg" target="_blank"><em>Gray’s Anatomy</em></a> (public domain).</figcaption>
+</figure>
+</div>
+<p>In humans and other primates, this ability starts with the fovea, a small patch at the center of the retina packed with light-sensitive cells that gives us sharp, detailed vision wherever we look. That detailed input is then passed through a series of brain areas, each building more complex representations than the last, until we arrive at “that’s my dog.”</p>
+<p>Tree shrews don’t have a fovea, and their vision is roughly ten times blurrier than ours. So our question was simple: can an animal with much coarser vision still recognize objects across these kinds of changes? And if so, what visual information is it relying on?</p>
+</section>
+<section id="what-does-the-world-look-like-to-a-tree-shrew" class="level2">
+<h2 class="anchored" data-anchor-id="what-does-the-world-look-like-to-a-tree-shrew">What does the world look like to a tree shrew?</h2>
+<p>Before testing the animals, we wanted to know what visual information actually makes it from the eye to the brain. To do that, we adapted <a href="https://isetbio.org/" target="_blank">ISETBio</a>, a computational model of the front end of human vision, into a tree shrew version that we call ISETTreeShrew. It uses measurements of the tree shrew eye to simulate how light passes through its optics and gets sampled by its cone cells.</p>
+<p>We ran a set of natural images, including faces, bodies, and everyday objects, through both the human and tree shrew models at several sizes. Then we asked whether the relationships among the images (which ones look alike and which look different) were preserved in each species. They were, as long as the images were scaled up for the tree shrew. Tree shrew responses to large images closely matched human responses to images about ten times smaller, the same tenfold gap seen in behavioral measurements of their visual acuity.</p>
+<p>We also reconstructed what each eye “sees” from the simulated cone responses and fed those images through a deep neural network trained to recognize objects. For large images, information about object categories survived the tree shrew’s blurrier front end. In other words, tree shrews should have enough visual information to tell objects apart, as long as the objects are big enough.</p>
+<p>You can see this for yourself below. Because human vision is so sharp, the human view barely changes as the image gets smaller. The tree shrew view is a different story: small images lose most of their detail, while large ones come through looking much like the human view.</p>
+<figure class="retina-compare figure" id="retina-compare">
+  <div class="rc-controls">
+    <label class="rc-select-label">Example
+      <select id="rc-example">
+        <option value="dog" selected="">Dog</option>
+        <option value="giraffe">Giraffe</option>
+        <option value="camel">Camel</option>
+        <option value="umbrella">Umbrella</option>
+        <option value="pineapple">Pineapple</option>
+      </select>
+    </label>
+    <div class="rc-sizes" role="group" aria-label="Image size">
+      <span class="rc-sizes-label">Image size</span>
+      <button type="button" data-size="1.25" aria-pressed="true" title="1.25° of visual angle">Smallest</button>
+      <button type="button" data-size="2.5" aria-pressed="false" title="2.5° of visual angle">Small</button>
+      <button type="button" data-size="5" aria-pressed="false" title="5° of visual angle">Medium</button>
+      <button type="button" data-size="10" aria-pressed="false" title="10° of visual angle">Large</button>
+    </div>
+  </div>
+  <div class="rc-stage" style="--pos: 50%">
+    <img class="rc-img rc-shrew figure-img" src="figures/retina/dog_treeshrew_1.25.png" alt="Tree shrew reconstruction">
+    <img class="rc-img rc-human figure-img" src="figures/retina/dog_human_1.25.png" alt="Human reconstruction">
+    <div class="rc-divider" aria-hidden="true"><span class="rc-handle"></span></div>
+    <span class="rc-tag rc-tag-left">Human</span>
+    <span class="rc-tag rc-tag-right">Tree shrew</span>
+    <input class="rc-range" type="range" min="0" max="100" value="50" aria-label="Drag to compare the human and tree shrew views">
+  </div>
+  <figcaption>Drag the slider to compare what the same image looks like after passing through a model of the human eye (left) and the tree shrew eye (right). Image size is how much of your field of view the image takes up, from smallest (1.25°, a bit smaller than your thumbnail at arm's length) to large (10°, about the width of your fist). Reconstructions from our ISETBio and ISETTreeShrew models; original images from Kriegeskorte et al. (2008).</figcaption>
+</figure>
+<script>
+(() => {
+  const root = document.getElementById("retina-compare");
+  if (!root) return;
+  const stage = root.querySelector(".rc-stage");
+  const human = root.querySelector(".rc-human");
+  const shrew = root.querySelector(".rc-shrew");
+  const select = root.querySelector("#rc-example");
+  const range = root.querySelector(".rc-range");
+  const buttons = [...root.querySelectorAll(".rc-sizes button")];
+  let size = "1.25";
+
+  const src = (name, species, s) => `figures/retina/${name}_${species}_${s}.png`;
+  function update() {
+    const name = select.value;
+    human.src = src(name, "human", size);
+    shrew.src = src(name, "treeshrew", size);
+    human.alt = `${select.options[select.selectedIndex].text}, human view at ${size}°`;
+    shrew.alt = `${select.options[select.selectedIndex].text}, tree shrew view at ${size}°`;
+  }
+  select.addEventListener("change", update);
+  buttons.forEach(b => b.addEventListener("click", () => {
+    size = b.dataset.size;
+    buttons.forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
+    update();
+  }));
+  range.addEventListener("input", () => stage.style.setProperty("--pos", range.value + "%"));
+
+  // Preload every image so switching is instant
+  ["dog", "giraffe", "camel", "umbrella", "pineapple"].forEach(n =>
+    ["human", "treeshrew"].forEach(sp =>
+      ["1.25", "2.5", "5", "10"].forEach(s => { const i = new Image(); i.src = src(n, sp, s); })));
+})();
+</script>
+</section>
+<section id="how-do-you-ask-a-tree-shrew-what-it-sees" class="level2">
+<h2 class="anchored" data-anchor-id="how-do-you-ask-a-tree-shrew-what-it-sees">How do you ask a tree shrew what it sees?</h2>
+<p>We built custom behavior boxes that attach directly to each animal’s home cage, so the tree shrews can walk in, work on the task whenever they like, and leave to take a break. Each trial starts when the shrew pokes its nose into a central port, which briefly shows a picture of a camel. Then two images appear, one on each side: a camel and a different object. Choosing the camel earns a sip of apple juice.</p>
+<p>The catch is that the camel never looks quite the same twice. It changes position, size, and viewpoint from trial to trial, so to do well the shrew has to recognize the camel itself rather than memorize a particular picture. The tree shrews were remarkably engaged, completing a median of 864 trials per session.</p>
+<p>We tested three versions of the task, each harder than the last:</p>
+<ul>
+<li><strong>Camel vs.&nbsp;wrench:</strong> two objects with very different shapes.</li>
+<li><strong>New camels and wrenches:</strong> after training, we swapped in different-looking camels and wrenches, like a two-humped camel or a box wrench.</li>
+<li><strong>Camel vs.&nbsp;rhino:</strong> two four-legged animals with much more similar overall shapes.</li>
+</ul>
+<div class="figure-idea callout callout-style-default callout-note callout-titled" title="Figure idea: the task in action">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Figure idea: the task in action
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Video + diagram.</strong> Embed a short looping clip from Supplementary Video 1 (muted, autoplay) next to a simple step-by-step trial diagram: nose poke → reference camel → two choices → juice. Below it, one row of example images for each of the three task versions (simplified Figure 2C).</p>
+</div>
+</div>
+</section>
+<section id="can-tree-shrews-recognize-objects-theyve-never-seen" class="level2">
+<h2 class="anchored" data-anchor-id="can-tree-shrews-recognize-objects-theyve-never-seen">Can tree shrews recognize objects they’ve never seen?</h2>
+<p>Yes. All three tree shrews learned the task, with average accuracy between 67% and 84% across task versions, well above the 50% expected from guessing. Even on the hardest version, camel vs.&nbsp;rhino, they performed well above chance.</p>
+<p>The real test of object recognition is generalization: recognizing an object in a view you’ve never seen before. During testing, we mixed in new images the shrews had never encountered. On new images where correct choices were rewarded, the shrews averaged 76–84% correct and outperformed a simple computer model trained on low-level image features, showing they weren’t just matching basic patterns of light and dark. Some new images were never rewarded at all, so the shrews got no feedback about whether they were right. Accuracy on these was lower and more variable, but every shrew still chose correctly above chance on both camel vs.&nbsp;wrench tasks, and accuracy didn’t improve over the session, suggesting they weren’t simply learning those images on the fly.</p>
+<p>The shrews were also consistent with each other. Images that were hard for one tree shrew tended to be hard for the others, which suggests they were all relying on similar visual information.</p>
+<div class="figure-idea callout callout-style-default callout-note callout-titled" title="Figure idea: accuracy on familiar vs. brand-new images">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Figure idea: accuracy on familiar vs.&nbsp;brand-new images
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Interactive chart.</strong> A simplified dot plot (combining Figures 3A and 4) with one column each for trained, new rewarded, and new unrewarded images, a dot per shrew, and a dashed line at 50% chance. Hovering a dot shows that shrew’s accuracy and an example image pair from that trial type. A toggle could switch between the three task versions.</p>
+</div>
+</div>
+</section>
+<section id="what-about-objects-in-the-real-world" class="level2">
+<h2 class="anchored" data-anchor-id="what-about-objects-in-the-real-world">What about objects in the real world?</h2>
+<p>Objects rarely appear on a plain gray background, so we also placed the camels and wrenches into natural scenes. The tree shrews could still pick out the camel (66–73% average accuracy), though it was harder than with a plain background. Busier, higher-contrast backgrounds made the task more difficult, similar to what has been seen in monkeys.</p>
+<div class="figure-idea callout callout-style-default callout-note callout-titled" title="Figure idea: busy backgrounds make it harder">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Figure idea: busy backgrounds make it harder
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Interactive chart.</strong> The background contrast vs.&nbsp;accuracy scatter plot from Figure 5C, where hovering over a point shows the actual camel and wrench pair on that background. Readers can see for themselves why the high-contrast scenes are harder.</p>
+</div>
+</div>
+</section>
+<section id="what-visual-information-are-they-using" class="level2">
+<h2 class="anchored" data-anchor-id="what-visual-information-are-they-using">What visual information are they using?</h2>
+<p>Once we knew tree shrews could recognize objects, we wanted to understand how. We compared their accuracy on each camel–distractor pair to a range of computer models, from simple measures like raw pixel differences and texture, to object outlines, to deep neural networks.</p>
+<p>A few patterns stood out:</p>
+<ul>
+<li><strong>Size matters.</strong> Shrews were more accurate when the camel was large relative to the distractor. But they still chose correctly when the distractor was the bigger image, so they weren’t just picking whichever object was larger.</li>
+<li><strong>Simple image statistics don’t explain it.</strong> Models based on texture, edges, or where a person would be likely to look didn’t track the shrews’ choices.</li>
+<li><strong>Deeper processing matches best.</strong> Representations from the later layers of deep neural networks, which capture more complex, object-level structure, corresponded best with the shrews’ behavior. One network, trained to treat different views of the same image as similar, still matched their behavior after we accounted for object size.</li>
+</ul>
+<div class="figure-idea callout callout-style-default callout-note callout-titled" title="Figure idea: which model sees like a tree shrew?">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Figure idea: which model sees like a tree shrew?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Chart.</strong> A simplified version of Figure 6B: one line per neural network showing how well each layer matches tree shrew behavior, from early layers (simple edges) to late layers (whole objects), with a shaded band for how well the shrews agree with each other. Small icons along the x-axis could illustrate what each stage of the network responds to. Could be made interactive by highlighting one network at a time.</p>
+</div>
+</div>
+</section>
+<section id="why-does-this-matter" class="level2">
+<h2 class="anchored" data-anchor-id="why-does-this-matter">Why does this matter?</h2>
+<p>We showed for the first time that tree shrews can recognize complex objects across changes in position, size, and viewpoint, despite seeing the world at a fraction of our visual resolution. Their behavior lines up best with the kind of deep, hierarchical processing thought to support object recognition in primates.</p>
+<p>That makes tree shrews a powerful point of comparison for understanding how the brain recognizes objects. As close relatives of primates with a smaller, more compact visual cortex, they let us ask which parts of our own visual system are essential for recognition and which came later in evolution. A natural next step is to pair this task with recordings from tree shrew visual cortex to see where and how these object representations emerge.</p>
+<p><em>This work is currently under revision. Meyer EE, Ong WS, Song C, Cottaris NP, Zhang L, Collina J, Brainard DH, Arcaro MJ. (2026). Transformation-tolerant object recognition in tree shrews despite lacking a fovea.</em></p>
 <a href="../../index.html" class="back-button">
   ← Back to Home
 </a>
