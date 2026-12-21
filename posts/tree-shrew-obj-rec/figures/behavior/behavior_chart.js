@@ -12,7 +12,7 @@
   const buttons = [...root.querySelectorAll(".bc-tasks button")];
   const NS = "http://www.w3.org/2000/svg";
 
-  const SHREWS = { Seymour: "#E69F00", Dominic: "#0072B2", Ryker: "#009E73" };
+  const SHREWS = { "Shrew Se": "#E69F00", "Shrew Do": "#0072B2", "Shrew Ry": "#009E73" };
   const COLS = [
     { type: "trained", label: ["Trained", "images"], short: ["Trained", "images"] },
     { type: "new_rewarded", label: ["New images,", "rewarded"], short: ["New,", "rewarded"] },
