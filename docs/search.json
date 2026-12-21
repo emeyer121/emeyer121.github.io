@@ -1,26 +1,5 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Emily E Meyer",
-    "section": "",
-    "text": "emeyer121@gmail.com\nComputational Neuroscience PhD Student\nUniversity of Pennsylvania\n\n\n\n\n\nComputational Neuroscience PhD Candidate at the University of Pennsylvania. Excited about understanding how we process our visual environment using behavioral, computational, and neural data. Experienced in extracting signals from noisy, natural experimental paradigms and using models to learn more about brain and behavior.\n\n\n\n\n  \n    \n    Tree Shrew Object Recognition\n  \n\n  \n    \n    Fenestration ↗\n  \n\n\n\n\n\n\nMeyer EE, Ong WS, Song C, Cottaris NP, Zhang L, Collina J, Brainard DH, Arcaro MJ. (2026). Transformation-tolerant object recognition in tree shrews despite lacking a fovea. Under revision.\nMeyer EE, Martynek M, Kastner S, Livingstone MS, Arcaro MJ. (2025). Expansion of a conserved architecture drives the evolution of the primate visual cortex. Proc. Natl. Acad. Sci. U.S.A. doi:10.1073/pnas.2421585122\nNienborg H & Meyer EE. (2021). Neuroscience needs behavior: inferring psychophysical strategy trial by trial. Neuron. doi:10.1016/j.neuron.2021.01.025\nYu D, Febbo IG, Maroteaux MJ, Wang H, Song Y, Han X, Sun C, Meyer EE, Rowe S, Chen Y, Canavier CC, Schrader LA. (2021). The transcription factor Shox2 shapes neuron firing properties and suppresses seizures by regulation of key ion channels in thalamocortical neurons. Cereb Cortex. doi:10.1093/cercor/bhaa414\nTeti M, Meyer EE, Kenyon G. (2020). Can lateral inhibition via sparse coding help explain V1 neuronal responses to natural stimuli? IEEE Southwest Symposium on Image Analysis and Interpretation (SSIAI). doi:10.1109/SSIAI49293.2020.9094598"
-  },
-  {
-    "objectID": "index.html#projects",
-    "href": "index.html#projects",
-    "title": "Emily E Meyer",
-    "section": "",
-    "text": "Tree Shrew Object Recognition\n  \n\n  \n    \n    Fenestration ↗"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site"
-  },
-  {
     "objectID": "posts/tree-shrew-obj-rec/index.html",
     "href": "posts/tree-shrew-obj-rec/index.html",
     "title": "Transformation-tolerant object recognition in tree shrews despite lacking a fovea",
@@ -28,46 +7,11 @@
     "text": "← Back to Home"
   },
   {
-    "objectID": "posts/tree-shrew-obj-rec/index.html#overview",
-    "href": "posts/tree-shrew-obj-rec/index.html#overview",
-    "title": "Tree Shrew Object Recognition",
-    "section": "",
-    "text": "← Back to Home"
-  },
-  {
-    "objectID": "posts/tree-shrew-obj-rec/index.html#background",
-    "href": "posts/tree-shrew-obj-rec/index.html#background",
-    "title": "Emily E Meyer",
-    "section": "Background",
-    "text": "Background\nWrite background here. You can add a static figure like this:\n\n\n\nFigure caption here"
-  },
-  {
-    "objectID": "posts/tree-shrew-obj-rec/index.html#methods",
-    "href": "posts/tree-shrew-obj-rec/index.html#methods",
-    "title": "Emily E Meyer",
-    "section": "Methods",
-    "text": "Methods\nWrite methods here.\n\nMore sections coming soon. ```"
-  },
-  {
-    "objectID": "posts/tree-shrew-obj-rec/index.html#what-are-tree-shrews-why-are-you-studying-them",
-    "href": "posts/tree-shrew-obj-rec/index.html#what-are-tree-shrews-why-are-you-studying-them",
-    "title": "Transformation-tolerant object recognition in tree shrews despite lacking a fovea",
-    "section": "What are tree shrews? Why are you studying them?",
-    "text": "What are tree shrews? Why are you studying them?\n\n  ← Back to Home"
-  },
-  {
     "objectID": "posts/tree-shrew-obj-rec/index.html#how-does-someone-study-the-visual-system",
     "href": "posts/tree-shrew-obj-rec/index.html#how-does-someone-study-the-visual-system",
     "title": "Transformation-tolerant object recognition in tree shrews despite lacking a fovea",
     "section": "How does someone study the visual system?",
     "text": "How does someone study the visual system?\nWe can learn a surprising amount about how the brain works just from behavior. When we get some visual input, like choosing a fresh, smooth apple over a bumpy, rotten one, that judgment tells us what kind of computation our brain must be doing to process that input and make a decision.\nWhile we can study this to some extent in humans, we can also learn a lot through studying the origins of where our brains come from, namely our evolutionary ancestors. Additionally, using animal subjects allows for more extensive data collection that would be really difficult and riskier to do in humans.\nFor example, much of what we know about how humans see comes from studying other primates, especially macaque monkeys. In a previous paper, my colleagues and I showed that the visual cortices of humans and macaques share much of the same underlying organization. That raises a natural question: how far back in evolution do these similarities go?\n\n\n\nVisual areas mapped on the cortex of macaques (top) and humans (bottom). Matching colors mark the same groups of areas in each species. Adapted from Meyer et al., 2025, PNAS.\n\n\nTo find out, we study tree shrews, one of the closest living relatives of primates. If tree shrews can solve the same visual problems we can, they likely share some of the brain structures and functions that makes it possible. Comparing their visual abilities to ours helps tease apart which specific structures and functions give rise to the way we see.\n\n\n\nEvolutionary relationships between tree shrews, primates, and other mammals, with approximate divergence times in millions of years ago (MYA). Adapted from the Arcaro Lab. Tree shrew photo (cropped): ian_dugdale, CC BY 4.0, via Wikimedia Commons. Macaque photo (cropped): Dr. Raju Kasambe, CC BY-SA 4.0, via Wikimedia Commons."
-  },
-  {
-    "objectID": "index.html#publications",
-    "href": "index.html#publications",
-    "title": "Emily E Meyer",
-    "section": "",
-    "text": "Meyer EE, Ong WS, Song C, Cottaris NP, Zhang L, Collina J, Brainard DH, Arcaro MJ. (2026). Transformation-tolerant object recognition in tree shrews despite lacking a fovea. Under revision.\nMeyer EE, Martynek M, Kastner S, Livingstone MS, Arcaro MJ. (2025). Expansion of a conserved architecture drives the evolution of the primate visual cortex. Proc. Natl. Acad. Sci. U.S.A. doi:10.1073/pnas.2421585122\nNienborg H & Meyer EE. (2021). Neuroscience needs behavior: inferring psychophysical strategy trial by trial. Neuron. doi:10.1016/j.neuron.2021.01.025\nYu D, Febbo IG, Maroteaux MJ, Wang H, Song Y, Han X, Sun C, Meyer EE, Rowe S, Chen Y, Canavier CC, Schrader LA. (2021). The transcription factor Shox2 shapes neuron firing properties and suppresses seizures by regulation of key ion channels in thalamocortical neurons. Cereb Cortex. doi:10.1093/cercor/bhaa414\nTeti M, Meyer EE, Kenyon G. (2020). Can lateral inhibition via sparse coding help explain V1 neuronal responses to natural stimuli? IEEE Southwest Symposium on Image Analysis and Interpretation (SSIAI). doi:10.1109/SSIAI49293.2020.9094598"
   },
   {
     "objectID": "posts/tree-shrew-obj-rec/index.html#what-does-it-take-to-recognize-an-object",
@@ -117,5 +61,33 @@
     "title": "Transformation-tolerant object recognition in tree shrews despite lacking a fovea",
     "section": "Why does this matter?",
     "text": "Why does this matter?\nWe showed for the first time that tree shrews can recognize complex objects across changes in position, size, and viewpoint, despite seeing the world at a fraction of our visual resolution.\nThat makes tree shrews a powerful point of comparison for understanding how the brain recognizes objects. As close relatives of primates with a smaller, more compact visual cortex, they let us ask which parts of our own visual system are essential for recognition and which came later in evolution. A natural next step is to pair this task with neural recordings from tree shrew visual cortex to see where and how these object representations emerge.\nThis work is currently under revision. Meyer EE, Ong WS, Song C, Cottaris NP, Zhang L, Collina J, Brainard DH, Arcaro MJ. (2026). Transformation-tolerant object recognition in tree shrews despite lacking a fovea.\n\n  ← Back to Home"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Emily E Meyer",
+    "section": "",
+    "text": "emeyer121@gmail.com\nComputational Neuroscience PhD Student\nUniversity of Pennsylvania\n\n\n\n\n\nComputational Neuroscience PhD Candidate at the University of Pennsylvania. Excited about understanding how we process our visual environment using behavioral, computational, and neural data. Experienced in extracting signals from noisy, natural experimental paradigms and using models to learn more about brain and behavior.\n\n\n\n\n  \n    \n    Tree Shrew Object Recognition\n  \n\n  \n    \n    Fenestration ↗\n  \n\n\n\n\n\n\nMeyer EE, Ong WS, Song C, Cottaris NP, Zhang L, Collina J, Brainard DH, Arcaro MJ. (2026). Transformation-tolerant object recognition in tree shrews despite lacking a fovea. Under revision.\nMeyer EE, Martynek M, Kastner S, Livingstone MS, Arcaro MJ. (2025). Expansion of a conserved architecture drives the evolution of the primate visual cortex. Proc. Natl. Acad. Sci. U.S.A. doi:10.1073/pnas.2421585122\nNienborg H & Meyer EE. (2021). Neuroscience needs behavior: inferring psychophysical strategy trial by trial. Neuron. doi:10.1016/j.neuron.2021.01.025\nYu D, Febbo IG, Maroteaux MJ, Wang H, Song Y, Han X, Sun C, Meyer EE, Rowe S, Chen Y, Canavier CC, Schrader LA. (2021). The transcription factor Shox2 shapes neuron firing properties and suppresses seizures by regulation of key ion channels in thalamocortical neurons. Cereb Cortex. doi:10.1093/cercor/bhaa414\nTeti M, Meyer EE, Kenyon G. (2020). Can lateral inhibition via sparse coding help explain V1 neuronal responses to natural stimuli? IEEE Southwest Symposium on Image Analysis and Interpretation (SSIAI). doi:10.1109/SSIAI49293.2020.9094598"
+  },
+  {
+    "objectID": "index.html#projects",
+    "href": "index.html#projects",
+    "title": "Emily E Meyer",
+    "section": "",
+    "text": "Tree Shrew Object Recognition\n  \n\n  \n    \n    Fenestration ↗"
+  },
+  {
+    "objectID": "index.html#publications",
+    "href": "index.html#publications",
+    "title": "Emily E Meyer",
+    "section": "",
+    "text": "Meyer EE, Ong WS, Song C, Cottaris NP, Zhang L, Collina J, Brainard DH, Arcaro MJ. (2026). Transformation-tolerant object recognition in tree shrews despite lacking a fovea. Under revision.\nMeyer EE, Martynek M, Kastner S, Livingstone MS, Arcaro MJ. (2025). Expansion of a conserved architecture drives the evolution of the primate visual cortex. Proc. Natl. Acad. Sci. U.S.A. doi:10.1073/pnas.2421585122\nNienborg H & Meyer EE. (2021). Neuroscience needs behavior: inferring psychophysical strategy trial by trial. Neuron. doi:10.1016/j.neuron.2021.01.025\nYu D, Febbo IG, Maroteaux MJ, Wang H, Song Y, Han X, Sun C, Meyer EE, Rowe S, Chen Y, Canavier CC, Schrader LA. (2021). The transcription factor Shox2 shapes neuron firing properties and suppresses seizures by regulation of key ion channels in thalamocortical neurons. Cereb Cortex. doi:10.1093/cercor/bhaa414\nTeti M, Meyer EE, Kenyon G. (2020). Can lateral inhibition via sparse coding help explain V1 neuronal responses to natural stimuli? IEEE Southwest Symposium on Image Analysis and Interpretation (SSIAI). doi:10.1109/SSIAI49293.2020.9094598"
   }
 ]
