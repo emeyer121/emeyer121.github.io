@@ -270,19 +270,12 @@ ul.task-list li input[type="checkbox"] {
 <section id="what-about-objects-in-the-real-world" class="level2">
 <h2 class="anchored" data-anchor-id="what-about-objects-in-the-real-world">What about objects in the real world?</h2>
 <p>Objects rarely appear on a plain gray background, so we also placed the camels and wrenches into natural scenes. The tree shrews could still pick out the camel (66–73% average accuracy), though it was harder than with a plain background. Busier, higher-contrast backgrounds made the task more difficult, similar to what has been seen in monkeys.</p>
-<div class="figure-idea callout callout-style-default callout-note callout-titled" title="Figure idea: busy backgrounds make it harder">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Figure idea: busy backgrounds make it harder
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><strong>Interactive chart.</strong> The background contrast vs.&nbsp;accuracy scatter plot from Figure 5C, where hovering over a point shows the actual camel and wrench pair on that background. Readers can see for themselves why the high-contrast scenes are harder.</p>
-</div>
-</div>
+<figure class="behav-chart figure" id="bg-chart">
+  <svg role="img" aria-label="Accuracy for each camel and wrench pair plotted against how much contrast its background has. Accuracy tends to drop as background contrast increases."></svg>
+  <div class="bc-detail" aria-live="polite"></div>
+  <figcaption>Each dot is one camel and wrench pair shown on the same natural background, with accuracy pooled across all three tree shrews. Background contrast measures how much pixel brightness varies across the image (RMS contrast). The black line shows the overall trend: accuracy drops as backgrounds have greater contrast. Hover over or tap a dot to see the images.</figcaption>
+</figure>
+<script src="figures/behavior/background_chart.js"></script>
 </section>
 <section id="what-visual-information-are-they-using" class="level2">
 <h2 class="anchored" data-anchor-id="what-visual-information-are-they-using">What visual information are they using?</h2>

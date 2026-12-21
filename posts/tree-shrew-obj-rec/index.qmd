@@ -9,6 +9,9 @@ resources:
   - figures/task_video_poster.jpg
   - figures/behavior/behavior_sessions.json
   - figures/behavior/behavior_chart.js
+  - figures/behavior/background_pairs.json
+  - figures/behavior/background_chart.js
+  - figures/behavior/bgstim/*.jpg
   - figures/behavior/stim/*.jpg
 ---
 
@@ -167,9 +170,14 @@ The shrews were also consistent with each other. Images that were hard for one t
 
 Objects rarely appear on a plain gray background, so we also placed the camels and wrenches into natural scenes. The tree shrews could still pick out the camel (66–73% average accuracy), though it was harder than with a plain background. Busier, higher-contrast backgrounds made the task more difficult, similar to what has been seen in monkeys.
 
-::: {.callout-note .figure-idea title="Figure idea: busy backgrounds make it harder"}
-**Interactive chart.** The background contrast vs. accuracy scatter plot from Figure 5C, where hovering over a point shows the actual camel and wrench pair on that background. Readers can see for themselves why the high-contrast scenes are harder.
-:::
+```{=html}
+<figure class="behav-chart" id="bg-chart">
+  <svg role="img" aria-label="Accuracy for each camel and wrench pair plotted against how much contrast its background has. Accuracy tends to drop as background contrast increases."></svg>
+  <div class="bc-detail" aria-live="polite"></div>
+  <figcaption>Each dot is one camel and wrench pair shown on the same natural background, with accuracy pooled across all three tree shrews. Background contrast measures how much pixel brightness varies across the image (RMS contrast). The black line shows the overall trend: accuracy drops as backgrounds have greater contrast. Hover over or tap a dot to see the images.</figcaption>
+</figure>
+<script src="figures/behavior/background_chart.js"></script>
+```
 
 ## What visual information are they using?
 
