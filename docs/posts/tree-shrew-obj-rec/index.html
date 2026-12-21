@@ -137,7 +137,7 @@ ul.task-list li input[type="checkbox"] {
 <p>For example, much of what we know about how humans see comes from studying other primates, especially macaque monkeys. In a <a href="https://doi.org/10.1073/pnas.2421585122" target="_blank">previous paper</a>, my colleagues and I showed that the visual cortices of humans and macaques share much of the same underlying organization. That raises a natural question: how far back in evolution do these similarities go?</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="figures/macaque_human_visual_areas.png" class="img-fluid figure-img" alt="Macaque and human brains with visual areas colored by region"></p>
+<p><img src="figures/macaque_human_visual_areas.png" class="brain-compare img-fluid figure-img" alt="Macaque and human brains with visual areas colored by region"></p>
 <figcaption>Visual areas mapped on the cortex of macaques (top) and humans (bottom). Matching colors mark the same groups of areas in each species. Adapted from <a href="https://doi.org/10.1073/pnas.2421585122" target="_blank">Meyer et al., 2025, <em>PNAS</em></a>.</figcaption>
 </figure>
 </div>
@@ -279,12 +279,12 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="what-visual-information-are-they-using" class="level2">
 <h2 class="anchored" data-anchor-id="what-visual-information-are-they-using">What visual information are they using?</h2>
-<p>Once we knew tree shrews could recognize objects, we wanted to understand how. We compared their accuracy on each camel–distractor pair to a range of computer models, from simple measures like raw pixel differences and texture, to object outlines, to deep neural networks.</p>
+<p>Once we knew tree shrews could recognize objects, we wanted to understand how - specifically, what features of the images are they using to make their decisions? We compared their accuracy on each camel–wrench pair on the original task to a range of computer models, from simple measures like raw pixel differences and texture, to object outlines, to deep neural networks.</p>
 <p>A few patterns stood out:</p>
 <ul>
 <li><strong>Size matters.</strong> Shrews were more accurate when the camel was large relative to the distractor. But they still chose correctly when the distractor was the bigger image, so they weren’t just picking whichever object was larger.</li>
 <li><strong>Simple image statistics don’t explain it.</strong> Models based on texture, edges, or where a person would be likely to look didn’t track the shrews’ choices.</li>
-<li><strong>Deeper processing matches best.</strong> Representations from the later layers of deep neural networks, which capture more complex, object-level structure, corresponded best with the shrews’ behavior. One network, trained to treat different views of the same image as similar, still matched their behavior after we accounted for object size.</li>
+<li><strong>Deeper processing matches best, but is noisy.</strong> Representations from the later layers of deep neural networks, which capture more complex, object-level structure, corresponded best with the shrews’ behavior. One network, trained to treat different views of the same image as similar, still matched their behavior after we accounted for object size. However, these effects are not very robust to slight perturbations.</li>
 </ul>
 <div class="figure-idea callout callout-style-default callout-note callout-titled" title="Figure idea: which model sees like a tree shrew?">
 <div class="callout-header d-flex align-content-center">
@@ -302,8 +302,8 @@ Figure idea: which model sees like a tree shrew?
 </section>
 <section id="why-does-this-matter" class="level2">
 <h2 class="anchored" data-anchor-id="why-does-this-matter">Why does this matter?</h2>
-<p>We showed for the first time that tree shrews can recognize complex objects across changes in position, size, and viewpoint, despite seeing the world at a fraction of our visual resolution. Their behavior lines up best with the kind of deep, hierarchical processing thought to support object recognition in primates.</p>
-<p>That makes tree shrews a powerful point of comparison for understanding how the brain recognizes objects. As close relatives of primates with a smaller, more compact visual cortex, they let us ask which parts of our own visual system are essential for recognition and which came later in evolution. A natural next step is to pair this task with recordings from tree shrew visual cortex to see where and how these object representations emerge.</p>
+<p>We showed for the first time that tree shrews can recognize complex objects across changes in position, size, and viewpoint, despite seeing the world at a fraction of our visual resolution.</p>
+<p>That makes tree shrews a powerful point of comparison for understanding how the brain recognizes objects. As close relatives of primates with a smaller, more compact visual cortex, they let us ask which parts of our own visual system are essential for recognition and which came later in evolution. A natural next step is to pair this task with neural recordings from tree shrew visual cortex to see where and how these object representations emerge.</p>
 <p><em>This work is currently under revision. Meyer EE, Ong WS, Song C, Cottaris NP, Zhang L, Collina J, Brainard DH, Arcaro MJ. (2026). Transformation-tolerant object recognition in tree shrews despite lacking a fovea.</em></p>
 <a href="../../index.html" class="back-button">
   ← Back to Home

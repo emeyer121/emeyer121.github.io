@@ -29,7 +29,7 @@ While we can study this to some extent in humans, we can also learn a lot throug
 
 For example, much of what we know about how humans see comes from studying other primates, especially macaque monkeys. In a [previous paper](https://doi.org/10.1073/pnas.2421585122){target="_blank"}, my colleagues and I showed that the visual cortices of humans and macaques share much of the same underlying organization. That raises a natural question: how far back in evolution do these similarities go?
 
-![Visual areas mapped on the cortex of macaques (top) and humans (bottom). Matching colors mark the same groups of areas in each species. Adapted from [Meyer et al., 2025, *PNAS*](https://doi.org/10.1073/pnas.2421585122){target="_blank"}.](figures/macaque_human_visual_areas.png){fig-alt="Macaque and human brains with visual areas colored by region"}
+![Visual areas mapped on the cortex of macaques (top) and humans (bottom). Matching colors mark the same groups of areas in each species. Adapted from [Meyer et al., 2025, *PNAS*](https://doi.org/10.1073/pnas.2421585122){target="_blank"}.](figures/macaque_human_visual_areas.png){fig-alt="Macaque and human brains with visual areas colored by region" .brain-compare}
 
 To find out, we study tree shrews, one of the closest living relatives of primates. If tree shrews can solve the same visual problems we can, they likely share some of the brain structures and functions that makes it possible. Comparing their visual abilities to ours helps tease apart which specific structures and functions give rise to the way we see.
 
