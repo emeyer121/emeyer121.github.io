@@ -14,6 +14,12 @@ h1, h2, h3, h4, h5, h6 {
   border-bottom: none !important;
 }
 
+/* ── Macaque / human brain figure ───────── */
+img.brain-compare {
+  max-width: 440px;
+  width: 100%;
+}
+
 /* ── Species tree figure ────────────────── */
 /* Tall figure: cap its width on desktop so it isn't huge */
 img.species-tree {
@@ -201,6 +207,153 @@ img.species-tree {
 }
 
 .post-video figcaption {
+  color: var(--text-subtle);
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  text-align: center;
+  font-style: italic;
+  margin-top: 0.6rem;
+}
+
+/* ── Per-session accuracy chart ─────────── */
+.behav-chart {
+  margin: 2rem auto;
+  max-width: 600px;
+  font-size: 0.85rem;
+}
+
+.bc-tasks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+
+.bc-tasks button {
+  font: inherit;
+  padding: 0.25rem 0.7rem;
+  border: 1px solid var(--accent-primary);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--accent-primary);
+  cursor: pointer;
+  letter-spacing: 0;
+}
+
+.bc-tasks button[aria-pressed="true"] {
+  background: var(--accent-primary);
+  color: #fff;
+}
+
+.behav-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.bc-grid { stroke: #e6e6e6; stroke-width: 1; }
+.bc-tick { fill: var(--text-subtle); font-size: 12px; }
+.bc-axis { fill: var(--text-main); font-size: 13px; font-weight: 600; }
+.bc-col { fill: var(--text-main); font-size: 13px; font-weight: 600; }
+.bc-chance { stroke: #888; stroke-width: 1.5; stroke-dasharray: 6 5; }
+.bc-chance-label { fill: var(--text-subtle); font-size: 11px; font-style: italic; }
+.bc-mean { stroke: #111; stroke-width: 3; stroke-linecap: round; pointer-events: none; }
+.bc-mean-label {
+  fill: #111;
+  font-size: 12px;
+  font-weight: 700;
+  paint-order: stroke;
+  stroke: var(--bs-body-bg, #fff);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.bc-fit { stroke: #111; stroke-width: 2.5; stroke-linecap: round; pointer-events: none; }
+.bc-bgthumb { opacity: 0.9; }
+
+.bc-dot {
+  fill-opacity: 0.8;
+  stroke: #fff;
+  stroke-width: 1;
+  cursor: pointer;
+}
+
+.bc-dot:hover,
+.bc-dot:focus,
+.bc-dot.is-selected {
+  fill-opacity: 1;
+  stroke: #111;
+  stroke-width: 2;
+  outline: none;
+}
+
+.bc-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3rem 1rem;
+  margin-top: 0.4rem;
+  color: var(--text-main);
+}
+
+.bc-legend > span { display: inline-flex; align-items: center; gap: 0.35rem; }
+
+.bc-swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  vertical-align: middle;
+}
+
+.bc-mean-key {
+  display: inline-block;
+  width: 16px;
+  height: 3px;
+  background: #111;
+  border-radius: 2px;
+}
+
+.bc-detail {
+  margin-top: 0.8rem;
+  padding: 0.7rem 0.9rem;
+  min-height: 4.5rem;
+  border-radius: 8px;
+  background: var(--accent-light);
+  color: var(--text-main);
+}
+
+.bc-detail p { margin: 0; }
+.bc-hint { color: var(--text-subtle); font-style: italic; }
+.bc-n { color: var(--text-subtle); }
+
+.bc-pair {
+  display: flex;
+  gap: 0.8rem;
+  justify-content: center;
+  margin-top: 0.6rem;
+}
+
+.bc-pair figure { margin: 0; text-align: center; }
+
+.bc-pair img {
+  width: 120px;
+  height: 120px;
+  border-radius: 6px;
+  display: block;
+}
+
+.bc-pair figcaption {
+  font-size: 0.75rem;
+  color: var(--text-subtle);
+  margin-top: 0.2rem;
+}
+
+.behav-chart > figcaption {
   color: var(--text-subtle);
   font-size: 0.78rem;
   letter-spacing: 0.02em;
